@@ -30,4 +30,4 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Shanghai
-          delay: 3000
+          delay: 3
